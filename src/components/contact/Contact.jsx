@@ -16,12 +16,12 @@ const addressData = [
   {
     icon: faEnvelope,
     title: "My Email",
-    description: "test@mail.com",
+    description: "shivamkumar.devtech@gmail.com",
   },
   {
     icon: faPhone,
     title: "Call Me Now",
-    description: "000000000",
+    description: "+91 8221889594",
   },
 ];
 
@@ -39,7 +39,7 @@ const Contact = () => {
                 Let’s discuss your Project
               </p>
               <p className="text-[12px] xs:text-[14px] sm:text-lg md:text-lg max-lg:text-center pt-4 font-normal text-soft-dark">
-                I'm available for freelance work. Drop me a line if you have a
+                I'm available for work. Drop me a Email if you have a
                 project you think I'd be a good fit for.
               </p>
             </div>

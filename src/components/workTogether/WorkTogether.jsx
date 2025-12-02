@@ -28,5 +28,4 @@ const WorkTogether = () => {
     </div>
   );
 };
-
 export default WorkTogether;

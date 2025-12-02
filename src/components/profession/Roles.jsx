@@ -30,5 +30,4 @@ const Roles = ({ role }) => {
     </div>
   );
 };
-
 export default Roles;

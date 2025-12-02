@@ -1,23 +1,40 @@
 import Shivam from "../../assets/images/Shivam.png";
 import "./introduction.css";
 import InformationSummary from "./InformationSummary";
+import emailjs from "emailjs-com";
+
+// const sendEmail = () => {
+//   emailjs
+//     .send(
+//       "YOUR_SERVICE_ID",
+//       "YOUR_TEMPLATE_ID",
+//       {
+//         to_email: "shivamkumar.devtech@gmail.com",
+//         message: "Hello Shivam!",
+//       },
+//       "YOUR_PUBLIC_KEY"
+//     )
+//     .then(() => {
+//       alert("Message sent!");
+//     });
+// };
 
 // Information summary data
 const informationSummaryData = [
   {
     id: 1,
     title: "Experience",
-    description: "15 Y.",
+    description: "3 Years.",
   },
   {
     id: 2,
     title: "Projects Completed",
-    description: "250+",
+    description: "10+",
   },
   {
     id: 3,
     title: "Happy Clients",
-    description: "58",
+    description: "10+",
   },
 ];
 
@@ -42,14 +59,20 @@ const Introduction = () => {
             exploring new technologies to build faster, smarter, and more
             scalable solutions.
           </p>
-          <p className="text-center lg:text-start">
+          {/* <p className="text-center lg:text-start">
             <a
+              href="mailto:shivamkumar.devtech@gmail.com"
               className="btn-primary btn btn-xs xxs:btn-lg text-white"
-              href="mailto:example@gmail.com"
             >
               Say Hello!
             </a>
-          </p>
+            <button
+              onClick={sendEmail}
+              className="btn-primary btn btn-xs xxs:btn-lg text-white"
+            >
+              Say Hello!
+            </button>
+          </p> */}
         </div>
         <div className="mx-auto lg:mx-0 relative">
           <div className="grid max-xxs:grid-flow-col grid-cols-3 w-fit mt-10 gap-1">
@@ -60,13 +83,13 @@ const Introduction = () => {
         </div>
       </div>
       <div
-        className={`max-w-134 w-full h-full max-lg:mx-auto aspect-[536/636] relative`}
+        className={`max-w-134 w-auto h-auto max-lg:mx-auto aspect-[536/636] relative`}
       >
-        <img
+        {/* <img
           className={`shadow-2xl shadow-gray-200 w-full h-full absolute bottom-0 object-cover bg-white rounded-3xl`}
           src={Shivam}
           alt="person"
-        />
+        /> */}
       </div>
     </div>
   );

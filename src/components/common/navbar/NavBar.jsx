@@ -1,11 +1,12 @@
 import { useEffect, useState } from "react";
-// import logo from "../../../assets/logo.png";
+import logo2 from "../../../assets/logo2.png";
 import { Link } from "react-scroll";
+// import logo2 from "../../assets/logo2.png";
 
 const navItems = [
   { id: 1, name: "Home", url: "introduction" },
   { id: 2, name: "About", url: "profile" },
-  { id: 3, name: "Process", url: "work-process" },
+  // { id: 3, name: "Progress", url: "work-Progress" },
   { id: 4, name: "Portfolio", url: "portfolio" },
   { id: 5, name: "Blog", url: "blog" },
   { id: 6, name: "Services", url: "services" },
@@ -84,7 +85,6 @@ const NavBar = () => {
               {menu}
             </ul>
           </div>
-
           <Link
             href="#introduction"
             to={`introduction`}
@@ -94,11 +94,11 @@ const NavBar = () => {
           >
             {/* <img src={logo} className="h-8 sm:h-14 rounded-2xl" alt="logo" /> */}
             <p className="text-2xl sm:text-[32px] my-auto ms-[12px] font-semibold">
-              Shivam
+              {/* <img src="logo2.png" alt="" required/> */}
+              Protfolio
             </p>
           </Link>
         </div>
-
         <div className="lg:flex items-center">
           <ul className="hidden lg:flex menu menu-horizontal text-[16px] font-medium md:shrink-0">
             {menu}
@@ -119,5 +119,4 @@ const NavBar = () => {
     </div>
   );
 };
-
 export default NavBar;

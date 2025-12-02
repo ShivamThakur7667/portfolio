@@ -2,6 +2,9 @@ import img1 from "../../assets/images/blog/blog-1.jpg";
 import img2 from "../../assets/images/blog/blog-2.jpg";
 import img3 from "../../assets/images/blog/blog-3.jpg";
 import img4 from "../../assets/images/blog/blog-4.jpg";
+import img5 from "../../assets/images/blog/blog-5.jpg";
+import img6 from "../../assets/images/blog/blog-6.jpg";
+
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Pagination } from "swiper/modules";
 import MonoBlog from "./MonoBlog";
@@ -29,49 +32,49 @@ const blogData = [
   {
     id: 1,
     image: img1,
-    date: "22 Oct, 2020",
+    date: "22 Oct, 2023",
     comments: 246,
-    title: "Designing Engaging User Interfaces for Modern Web Apps",
-    link: "#!",
+    title: "MERN Stack Authentication Explained: JWT, Refresh Tokens & Secure Login Flow",
+    linkto: "google.com",
   },
   {
     id: 2,
     image: img2,
-    date: "22 Oct, 2020",
+    date: "15 Dec, 2023",
     comments: 246,
-    title: "Tips for Effective Dashboard Layouts and Usability",
+    title: "A Complete Beginner’s Guide to Building REST APIs with Node.js & Express (MERN + Backend)",
     link: "#!",
   },
   {
     id: 3,
     image: img3,
-    date: "22 Oct, 2020",
+    date: "12 Jan, 2024",
     comments: 246,
-    title: "How to Visualize Data for Better Product Decisions",
+    title: "Understanding Time & Space Complexity With Real Code Examples",
     link: "#!",
   },
   {
     id: 4,
     image: img4,
-    date: "22 Oct, 2020",
+    date: "2 Mar, 2024",
     comments: 246,
-    title: "Responsive Design: Adapting to All Devices Seamlessly",
+    title: "Responsive websits: Adapting to All Devices Seamlessly",
     link: "#!",
   },
   {
     id: 5,
-    image: img2,
-    date: "22 Oct, 2020",
+    image: img5,
+    date: "16 jun, 2024",
     comments: 246,
-    title: "Streamlining Workflows with UI/UX Best Practices",
+    title: "How to Choose the Right Data Structure",
     link: "#!",
   },
   {
     id: 6,
-    image: img1,
-    date: "22 Oct, 2020",
+    image: img6,
+    date: "1 Sep, 2025",
     comments: 246,
-    title: "Optimizing Interface Components for Performance",
+    title: "Understanding React Re-rendering: Why Your Components Render & How to Prevent Unnecessary Renders",
     link: "#!",
   },
 ];
@@ -82,8 +85,9 @@ const Blog = () => {
       <div className="max-w-135 text-center mx-auto pb-17.5">
         <p className="section-title pb-6">Blog</p>
         <p className="text-xs xs:text-[16px] md:text-lg text-gray-400">
-          Check out my recent blog posts where I share insights on design,
-          development, and the latest industry trends.
+          Explore my blog where I share insights on full-stack development,
+          system design, JavaScript frameworks, backend engineering, databases,
+          and my journey of becoming a better software engineer.
         </p>
       </div>
       <Swiper
@@ -105,5 +109,4 @@ const Blog = () => {
     </div>
   );
 };
-
 export default Blog;

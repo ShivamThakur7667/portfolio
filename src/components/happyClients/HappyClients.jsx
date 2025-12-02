@@ -178,5 +178,4 @@ const HappyClients = () => {
     </div>
   );
 };
-
 export default HappyClients;

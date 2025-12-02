@@ -3,21 +3,21 @@ import Roles from "./Roles";
 const rolesData = [
   {
     id: 1,
-    title: "User Experience (UX)",
+    title: "Frontend Development",
     description:
-      "I design intuitive and enjoyable experiences by understanding user needs, conducting research, and creating wireframes and prototypes that enhance usability.",
+      "I create responsive, accessible, and visually appealing user interfaces using HTML, CSS, JavaScript, React, Angular, and TypeScript. I focus on clean UI components, smooth interactions, and pixel-perfect layouts.",
   },
   {
     id: 2,
-    title: "User Interface (UI)",
+    title: "Backend Development",
     description:
-      "I craft visually appealing and consistent interfaces, focusing on layout, color, and typography to ensure a seamless and engaging user journey.",
+      "I build secure, scalable, and high-performance backend systems and REST APIs using Node.js and Express.js, following modular architecture and industry standard best practices.",
   },
   {
     id: 3,
-    title: "Web Development",
+    title: "Database & API Integration",
     description:
-      "I build responsive and high-performance web applications using modern technologies, ensuring accessibility, scalability, and maintainability.",
+      "I design optimized database structures, write efficient queries, and integrate applications with both SQL and NoSQL databases to ensure smooth data flow and reliable performance.",
   },
 ];
 
@@ -30,23 +30,27 @@ const Profession = () => {
       <div className="flex flex-col justify-between h-fit md:pe-8 lg:pe-35.75 max-md:text-center my-auto">
         <p className="section-title max-md:text-center">What I do?</p>
         <div className="mt-6 text-[14px]">
-          <p className="text-xs sm:text-lg font-normal text-gray-400 mb-4">
-            I specialize in designing user experiences, crafting engaging
-            interfaces, and building robust web applications that deliver value
-            and usability.
+          <p className="text-xs sm:text-lg font-normal text-gray-400 mb-2">
+            I build modern, scalable, and user-friendly web applications using
+            clean code practices and solid engineering principles.
+          </p>
+          <p className="text-xs sm:text-lg font-normal text-gray-400 mb-2">
+            From responsive interfaces to robust backend APIs, I work across the
+            full web development stack to deliver high-quality digital
+            experiences.
           </p>
           <p className="text-xs sm:text-lg font-normal text-gray-400">
-            My approach combines creativity and technical expertise to deliver
-            solutions that are both visually appealing and highly functional for
-            users.
+            My expertise spans frontend engineering, design-system
+            implementation, backend services, database modeling, and
+            performance-optimized application development.
           </p>
         </div>
-        <a
-          href="#!"
+        {/* <a
+          href="mailto:shivamkumar.devtech@gmail.com"
           className="mt-5 md:mt-12.5 btn btn-primary text-white w-fit md:py-3 md:px-6 text-[12px] sm:text-[16px] font-semibold max-md:mx-auto max-md:mb-5"
         >
-          Say Hello!
-        </a>
+          <button className="your-btn">Say Hello!</button>
+        </a> */}
       </div>
       <div className="">
         {rolesData.map((role, index) => (

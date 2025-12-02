@@ -39,7 +39,7 @@ const Form = () => {
   return (
     <div>
       <p className="text-[12px] xs:text-[14px] max-lg:text-center sm:text-lg font-normal text-soft-dark">
-        I'm always open to discussing product design work or partnership opportunities.
+        I'm always open to discussing product development work or partnership opportunities.
       </p>
       <div className="mx-2">
         <form onSubmit={onSubmit} className="flex flex-col gap-4 mt-4">
@@ -99,5 +99,4 @@ const Form = () => {
     </div>
   );
 };
-
 export default Form;

@@ -10,7 +10,7 @@ const projectData = [
   {
     id: 1,
     image: card1,
-    category: "UI-UX DESIGN",
+    category: "",
     title: "Product Admin Dashboard",
     description:
       "I focus on crafting smooth, responsive interfaces that balance aesthetic appeal with practical functionality.",
@@ -19,7 +19,7 @@ const projectData = [
   {
     id: 2,
     image: card2,
-    category: "UI-UX DESIGN",
+    category: "",
     title: "Product Admin Dashboard",
     description:
       "Designed an intuitive dashboard for product management, emphasizing clarity and user efficiency.",
@@ -28,7 +28,7 @@ const projectData = [
   {
     id: 3,
     image: card3,
-    category: "UI-UX DESIGN",
+    category: "",
     title: "Product Admin Dashboard",
     description:
       "Developed a modern admin panel with a focus on usability and seamless navigation for end users and so on.",
@@ -96,5 +96,4 @@ const Portfolio = () => {
     </div>
   );
 };
-
 export default Portfolio;
