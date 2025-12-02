@@ -1,5 +1,5 @@
 import { useEffect, useState } from "react";
-import logo2 from "../../../assets/logo2.png";
+// import logo2 from "../../../assets/logo2.png";
 import { Link } from "react-scroll";
 // import logo2 from "../../assets/logo2.png";
 
